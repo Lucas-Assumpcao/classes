@@ -1,0 +1,33 @@
+body  {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    width: 100dvw;
+    justify-content: center;
+    align-items: center;
+    transition: 1500ms;
+}
+
+.dark-mode {
+    background-color: rgb(20, 20, 20);
+    color: rgb(240,240,240);
+
+}
+
+button {
+    padding: 1px 2px;
+    font-size: 0.6rem;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(240,240,240);
+    color: rgb(20, 20, 20);
+    
+}
+
+button:hover {
+    background-color: pink;
+    cursor: pointer;
+    transform: scale(160%);
+    transition: 500ms;
+}
